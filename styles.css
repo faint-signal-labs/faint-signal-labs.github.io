@@ -666,6 +666,26 @@ button:focus-visible {
   border: 1px solid rgba(148, 163, 184, 0.12);
 }
 
+.focus-link {
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border);
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: var(--accent);
+  text-decoration: none;
+  transition: color 0.18s ease, gap 0.18s ease;
+}
+
+.focus-link:hover {
+  color: var(--text);
+  gap: 9px;
+}
+
 /* GitHub Org CTA Panel */
 .org-panel {
   display: flex;
