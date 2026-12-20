@@ -47,7 +47,14 @@ if (import.meta.url === `file://${process.argv[1]}`) {
     ...parsed,
   };
   const dataPath = join(ROOT, "releases", "releases.json");
-  const entries = addEntries(JSON.parse(readFileSync(dataPath, "utf8")), [entry]);
+  let entries;
+  try {
+    entries = addEntries(JSON.parse(readFileSync(dataPath, "utf8")), [entry]);
+  } catch (err) {
+    // Shown on the workflow run; fix the PR's release note and re-run the job.
+    console.log(`::error title=Release note rejected::${err.message}`);
+    process.exit(1);
+  }
   writeFileSync(dataPath, `[\n${entries.map((e) => `  ${JSON.stringify(e)}`).join(",\n")}\n]\n`);
   writeFileSync(join(ROOT, "feed.xml"), buildFeed(entries));
   output("skip", "false");
