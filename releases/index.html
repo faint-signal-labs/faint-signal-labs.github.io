@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Releases — Faint Signal Labs</title>
+  <meta name="description" content="What changed in CostCatchr and HoldingsRisk, release by release." />
+  <link rel="canonical" href="https://faintsignallabs.com/releases/" />
+  <meta name="theme-color" content="#08090e" />
+  <meta property="og:title" content="Faint Signal Labs releases" />
+  <meta property="og:description" content="What changed in CostCatchr and HoldingsRisk." />
+  <meta property="og:url" content="https://faintsignallabs.com/releases/" />
+  <meta property="og:image" content="https://faintsignallabs.com/assets/brand/og-image.png" />
+  <link rel="alternate" type="application/rss+xml" title="Faint Signal Labs releases" href="/feed.xml" />
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/brand/favicon-32.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/brand/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+  <style>
+    .rel-head { padding: 72px 0 28px; }
+    .rel-tools { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 36px; }
+    .rel-filter { font: 500 0.9rem var(--font-sans); color: var(--text-secondary); background: var(--bg-card); border: 1px solid var(--border); border-radius: 999px; padding: 9px 16px; min-height: 40px; cursor: pointer; }
+    .rel-filter[aria-pressed="true"] { color: var(--text); border-color: var(--accent-border); background: var(--accent-dim); }
+    .rel-rss { margin-left: auto; color: var(--text-secondary); font-size: 0.9rem; text-decoration: none; }
+    .rel-rss:hover { color: var(--accent); }
+    .rel-month { font-family: var(--font-display); font-size: 1.15rem; font-weight: 600; margin: 34px 0 12px; color: var(--text-secondary); }
+    .rel-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+    .rel-item { display: grid; grid-template-columns: 7.5rem minmax(0, 1fr); gap: 18px; background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius-md); padding: 18px 20px; scroll-margin-top: 90px; }
+    .rel-item:target { border-color: var(--accent-border); }
+    .rel-meta { display: grid; gap: 6px; align-content: start; font-size: 0.85rem; color: var(--text-muted); }
+    .rel-badge { justify-self: start; font-size: 0.78rem; font-weight: 600; border-radius: 6px; padding: 2px 8px; color: var(--accent); background: var(--accent-dim); text-decoration: none; }
+    .rel-badge.costcatchr { color: #fbbf24; background: rgba(251, 191, 36, 0.12); }
+    .rel-item h3 { margin: 0 0 4px; font-family: var(--font-display); font-size: 1.08rem; font-weight: 600; letter-spacing: -0.01em; }
+    .rel-item p { margin: 0; color: var(--text-secondary); }
+    .rel-empty { color: var(--text-secondary); }
+    @media (max-width: 600px) { .rel-item { grid-template-columns: minmax(0, 1fr); gap: 8px; } .rel-meta { grid-auto-flow: column; justify-content: start; align-items: center; gap: 10px; } .rel-rss { margin-left: 0; } }
+  </style>
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="/" class="brand" aria-label="Faint Signal Labs home">
+        <img src="/assets/brand/logo-mark-transparent.png" alt="Faint Signal Labs logo" class="brand-mark" width="34" height="34" />
+        <span class="brand-name">Faint Signal Labs</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="/#focus">Products</a>
+        <a href="/releases/" aria-current="page">Releases</a>
+        <a href="/#github">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="rel-head">
+      <h1 class="section-title">Releases</h1>
+      <p class="section-desc">What changed in CostCatchr and HoldingsRisk, newest first.</p>
+    </div>
+
+    <div class="rel-tools" role="group" aria-label="Filter by product">
+      <button type="button" class="rel-filter" data-product="all" aria-pressed="true">All</button>
+      <button type="button" class="rel-filter" data-product="holdingsrisk" aria-pressed="false">HoldingsRisk</button>
+      <button type="button" class="rel-filter" data-product="costcatchr" aria-pressed="false">CostCatchr</button>
+      <a class="rel-rss" href="/feed.xml">RSS feed</a>
+    </div>
+
+    <div id="releases"><p class="rel-empty">Loading releases…</p></div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="/assets/brand/logo-mark-transparent.png" alt="" width="22" height="22" aria-hidden="true" />
+        <span>Faint Signal Labs</span>
+      </div>
+      <div class="footer-meta">
+        <a href="https://costcatchr.com/" target="_blank" rel="noopener noreferrer">CostCatchr</a>
+        <span class="sep" aria-hidden="true">·</span>
+        <a href="https://holdingsrisk.com/" target="_blank" rel="noopener noreferrer">HoldingsRisk</a>
+        <span class="sep" aria-hidden="true">·</span>
+        <a href="/feed.xml">RSS</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+  {
+    const PRODUCTS = {
+      holdingsrisk: { name: "HoldingsRisk", url: "https://holdingsrisk.com/" },
+      costcatchr: { name: "CostCatchr", url: "https://costcatchr.com/" },
+    };
+    const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+    const day = (d) => new Date(`${d}T12:00:00Z`).toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric", timeZone: "UTC" });
+    const month = (d) => new Date(`${d}T12:00:00Z`).toLocaleDateString("en-US", { month: "long", year: "numeric", timeZone: "UTC" });
+    const box = document.getElementById("releases");
+    const buttons = [...document.querySelectorAll(".rel-filter")];
+    let all = [];
+
+    function render(filter) {
+      const list = all.filter((e) => PRODUCTS[e.product] && (filter === "all" || e.product === filter));
+      if (!list.length) { box.innerHTML = '<p class="rel-empty">No releases yet.</p>'; return; }
+      const groups = [];
+      for (const e of list) {
+        const m = month(e.date);
+        if (groups.at(-1)?.m !== m) groups.push({ m, items: [] });
+        groups.at(-1).items.push(e);
+      }
+      box.innerHTML = groups.map((g) => `<h2 class="rel-month">${esc(g.m)}</h2><ol class="rel-list">${g.items.map((e) => {
+        const p = PRODUCTS[e.product];
+        return `<li class="rel-item" id="${esc(e.id)}"><div class="rel-meta"><a class="rel-badge ${esc(e.product)}" href="${p.url}" target="_blank" rel="noopener noreferrer">${p.name}</a><time datetime="${esc(e.date)}">${esc(day(e.date))}</time></div><div><h3>${esc(e.title)}</h3><p>${esc(e.note)}</p></div></li>`;
+      }).join("")}</ol>`).join("");
+      if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView();
+    }
+
+    for (const b of buttons) b.addEventListener("click", () => {
+      for (const o of buttons) o.setAttribute("aria-pressed", String(o === b));
+      render(b.dataset.product);
+    });
+
+    fetch("/releases/releases.json", { cache: "no-cache" })
+      .then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
+      .then((data) => { all = data; render("all"); })
+      .catch(() => { box.innerHTML = '<p class="rel-empty">Releases could not be loaded. The <a href="/feed.xml">RSS feed</a> has the same list.</p>'; });
+  }
+  </script>
+</body>
+</html>

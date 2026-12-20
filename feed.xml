@@ -1,0 +1,266 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Faint Signal Labs releases</title>
+    <link>https://faintsignallabs.com/releases/</link>
+    <atom:link href="https://faintsignallabs.com/feed.xml" rel="self" type="application/rss+xml" />
+    <description>What changed in CostCatchr and HoldingsRisk.</description>
+    <language>en-us</language>
+    <item>
+      <title>HoldingsRisk: Faster pages</title>
+      <link>https://faintsignallabs.com/releases/#holdingsrisk-28</link>
+      <guid isPermaLink="false">holdingsrisk-28</guid>
+      <pubDate>Sun, 20 Dec 2026 12:00:00 GMT</pubDate>
+      <category>HoldingsRisk</category>
+      <description>Pages load faster and the site holds up better under heavy traffic.</description>
+    </item>
+    <item>
+      <title>CostCatchr: More dependable updates</title>
+      <link>https://faintsignallabs.com/releases/#costcatchr-77</link>
+      <guid isPermaLink="false">costcatchr-77</guid>
+      <pubDate>Sat, 19 Dec 2026 12:00:00 GMT</pubDate>
+      <category>CostCatchr</category>
+      <description>Reading issuer documents now retries automatically after a failure, so updates are less likely to be delayed.</description>
+    </item>
+    <item>
+      <title>HoldingsRisk: Live SEC updates restored</title>
+      <link>https://faintsignallabs.com/releases/#holdingsrisk-27</link>
+      <guid isPermaLink="false">holdingsrisk-27</guid>
+      <pubDate>Sat, 19 Dec 2026 12:00:00 GMT</pubDate>
+      <category>HoldingsRisk</category>
+      <description>New SEC filings appear within two hours again, after a gap from Dec 13 to Dec 19. Filings from that period have been added.</description>
+    </item>
+    <item>
+      <title>HoldingsRisk: Ongoing incidents rechecked automatically</title>
+      <link>https://faintsignallabs.com/releases/#holdingsrisk-26</link>
+      <guid isPermaLink="false">holdingsrisk-26</guid>
+      <pubDate>Sat, 19 Dec 2026 12:00:00 GMT</pubDate>
+      <category>HoldingsRisk</category>
+      <description>Ongoing incidents are checked against recent news through the day. They close when service is reported restored, and the homepage shows when each one was last confirmed.</description>
+    </item>
+    <item>
+      <title>HoldingsRisk: Plain-English filing summaries</title>
+      <link>https://faintsignallabs.com/releases/#holdingsrisk-25</link>
+      <guid isPermaLink="false">holdingsrisk-25</guid>
+      <pubDate>Sat, 19 Dec 2026 12:00:00 GMT</pubDate>
+      <category>HoldingsRisk</category>
+      <description>SEC filing events now read as short, plain-English summaries of what the company disclosed.</description>
+    </item>
+    <item>
+      <title>HoldingsRisk: Ongoing means still disrupted</title>
+      <link>https://faintsignallabs.com/releases/#holdingsrisk-24</link>
+      <guid isPermaLink="false">holdingsrisk-24</guid>
+      <pubDate>Sat, 19 Dec 2026 12:00:00 GMT</pubDate>
+      <category>HoldingsRisk</category>
+      <description>Events are marked ongoing only while a disruption is actually continuing, and every status change carries a dated note and its source.</description>
+    </item>
+    <item>
+      <title>HoldingsRisk: Sharper severity for SEC filings</title>
+      <link>https://faintsignallabs.com/releases/#holdingsrisk-22</link>
+      <guid isPermaLink="false">holdingsrisk-22</guid>
+      <pubDate>Sat, 19 Dec 2026 12:00:00 GMT</pubDate>
+      <category>HoldingsRisk</category>
+      <description>Every 8-K is now read in full and rated for how much it matters to investors and customers, so cyber incidents, outages and late filings stand out from routine paperwork. A full year of filing history was re-rated.</description>
+    </item>
+    <item>
+      <title>HoldingsRisk: Routine filings age out</title>
+      <link>https://faintsignallabs.com/releases/#holdingsrisk-16</link>
+      <guid isPermaLink="false">holdingsrisk-16</guid>
+      <pubDate>Sun, 13 Dec 2026 12:00:00 GMT</pubDate>
+      <category>HoldingsRisk</category>
+      <description>Routine SEC filing events now drop off after 30 days, keeping the timeline focused on what is current.</description>
+    </item>
+    <item>
+      <title>HoldingsRisk: SEC filings for the whole S&amp;P 500</title>
+      <link>https://faintsignallabs.com/releases/#holdingsrisk-15</link>
+      <guid isPermaLink="false">holdingsrisk-15</guid>
+      <pubDate>Sun, 13 Dec 2026 12:00:00 GMT</pubDate>
+      <category>HoldingsRisk</category>
+      <description>HoldingsRisk now follows SEC 8-K filings for every S&amp;P 500 company, from a live feed of new filings.</description>
+    </item>
+    <item>
+      <title>HoldingsRisk: Homepage action cards and risk calendar</title>
+      <link>https://faintsignallabs.com/releases/#holdingsrisk-14</link>
+      <guid isPermaLink="false">holdingsrisk-14</guid>
+      <pubDate>Sun, 13 Dec 2026 12:00:00 GMT</pubDate>
+      <category>HoldingsRisk</category>
+      <description>The homepage now leads with the incidents and deadlines that need attention, plus a 52-week calendar of risk events.</description>
+    </item>
+    <item>
+      <title>HoldingsRisk: Password reset by email</title>
+      <link>https://faintsignallabs.com/releases/#holdingsrisk-13</link>
+      <guid isPermaLink="false">holdingsrisk-13</guid>
+      <pubDate>Sun, 13 Dec 2026 12:00:00 GMT</pubDate>
+      <category>HoldingsRisk</category>
+      <description>Forgot your password? You can now reset it by email from the sign-in page.</description>
+    </item>
+    <item>
+      <title>HoldingsRisk: Fewer false alarms from status pages</title>
+      <link>https://faintsignallabs.com/releases/#holdingsrisk-11</link>
+      <guid isPermaLink="false">holdingsrisk-11</guid>
+      <pubDate>Sun, 13 Dec 2026 12:00:00 GMT</pubDate>
+      <category>HoldingsRisk</category>
+      <description>Healthy service status pages no longer create risk events, and incidents close automatically once the provider marks them resolved.</description>
+    </item>
+    <item>
+      <title>HoldingsRisk: Redesigned risk desk</title>
+      <link>https://faintsignallabs.com/releases/#holdingsrisk-4</link>
+      <guid isPermaLink="false">holdingsrisk-4</guid>
+      <pubDate>Sat, 12 Dec 2026 12:00:00 GMT</pubDate>
+      <category>HoldingsRisk</category>
+      <description>A new editorial layout for the risk desk, with a clearer, multi-signal view of encryption readiness for every company.</description>
+    </item>
+    <item>
+      <title>HoldingsRisk: Public live risk timeline</title>
+      <link>https://faintsignallabs.com/releases/#holdingsrisk-2</link>
+      <guid isPermaLink="false">holdingsrisk-2</guid>
+      <pubDate>Sat, 12 Dec 2026 12:00:00 GMT</pubDate>
+      <category>HoldingsRisk</category>
+      <description>A public timeline of risk events across tracked companies, funds and critical service providers, plus checks of each company's readiness for the NSA CNSA 2.0 encryption deadlines.</description>
+    </item>
+    <item>
+      <title>CostCatchr: Recent fee changes for AI assistants</title>
+      <link>https://faintsignallabs.com/releases/#costcatchr-62</link>
+      <guid isPermaLink="false">costcatchr-62</guid>
+      <pubDate>Sun, 06 Dec 2026 12:00:00 GMT</pubDate>
+      <category>CostCatchr</category>
+      <description>AI assistants connected to CostCatchr can now ask for the latest fee and rate changes.</description>
+    </item>
+    <item>
+      <title>CostCatchr: Cost Radar</title>
+      <link>https://faintsignallabs.com/releases/#costcatchr-61</link>
+      <guid isPermaLink="false">costcatchr-61</guid>
+      <pubDate>Sun, 06 Dec 2026 12:00:00 GMT</pubDate>
+      <category>CostCatchr</category>
+      <description>A new Cost Radar page shows recent cost changes across credit cards and bank accounts in one place.</description>
+    </item>
+    <item>
+      <title>CostCatchr: More reliable disclosure monitoring</title>
+      <link>https://faintsignallabs.com/releases/#costcatchr-60</link>
+      <guid isPermaLink="false">costcatchr-60</guid>
+      <pubDate>Sun, 06 Dec 2026 12:00:00 GMT</pubDate>
+      <category>CostCatchr</category>
+      <description>Monitoring now reaches issuer pages that block automated checks, so fewer changes are missed.</description>
+    </item>
+    <item>
+      <title>CostCatchr: Full 2026 catalog audit</title>
+      <link>https://faintsignallabs.com/releases/#costcatchr-47</link>
+      <guid isPermaLink="false">costcatchr-47</guid>
+      <pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
+      <category>CostCatchr</category>
+      <description>Every bank account APY and every credit card reward, credit and fee was re-verified against 2026 disclosures.</description>
+    </item>
+    <item>
+      <title>CostCatchr: APR, APY and fee history charts</title>
+      <link>https://faintsignallabs.com/releases/#costcatchr-46</link>
+      <guid isPermaLink="false">costcatchr-46</guid>
+      <pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
+      <category>CostCatchr</category>
+      <description>Card and bank pages now chart each product's APR or APY and fee history over time.</description>
+    </item>
+    <item>
+      <title>CostCatchr: 20 flagship credit cards added</title>
+      <link>https://faintsignallabs.com/releases/#costcatchr-45</link>
+      <guid isPermaLink="false">costcatchr-45</guid>
+      <pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
+      <category>CostCatchr</category>
+      <description>Added 20 flagship cards from Chase, Capital One, Wells Fargo, Bilt, Citi, U.S. Bank and SoFi.</description>
+    </item>
+    <item>
+      <title>CostCatchr: Plain-English copy</title>
+      <link>https://faintsignallabs.com/releases/#costcatchr-40</link>
+      <guid isPermaLink="false">costcatchr-40</guid>
+      <pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
+      <category>CostCatchr</category>
+      <description>Replaced technical jargon with plain-English explanations across the site.</description>
+    </item>
+    <item>
+      <title>CostCatchr: Prime rate tracking</title>
+      <link>https://faintsignallabs.com/releases/#costcatchr-39</link>
+      <guid isPermaLink="false">costcatchr-39</guid>
+      <pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
+      <category>CostCatchr</category>
+      <description>The status page now tracks the US prime rate, separates live alerts from longer-term trends, and shows the dollar impact of rate changes.</description>
+    </item>
+    <item>
+      <title>CostCatchr: 2026 rate history</title>
+      <link>https://faintsignallabs.com/releases/#costcatchr-35</link>
+      <guid isPermaLink="false">costcatchr-35</guid>
+      <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
+      <category>CostCatchr</category>
+      <description>Added January to September 2026 rate history for tracked cards and accounts, from archived issuer pages.</description>
+    </item>
+    <item>
+      <title>CostCatchr: CostCatchr for AI assistants</title>
+      <link>https://faintsignallabs.com/releases/#costcatchr-31</link>
+      <guid isPermaLink="false">costcatchr-31</guid>
+      <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
+      <category>CostCatchr</category>
+      <description>AI assistants can now look up CostCatchr card and bank data through MCP at mcp.costcatchr.com, with a free tier. Privacy and terms pages were added.</description>
+    </item>
+    <item>
+      <title>CostCatchr: Disclosures checked every two hours</title>
+      <link>https://faintsignallabs.com/releases/#costcatchr-24</link>
+      <guid isPermaLink="false">costcatchr-24</guid>
+      <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
+      <category>CostCatchr</category>
+      <description>Issuer disclosure documents are checked for changes every two hours, with results on a public status page.</description>
+    </item>
+    <item>
+      <title>CostCatchr: Brokerage and fintech cash accounts</title>
+      <link>https://faintsignallabs.com/releases/#costcatchr-23</link>
+      <guid isPermaLink="false">costcatchr-23</guid>
+      <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
+      <category>CostCatchr</category>
+      <description>Added Vanguard Cash Plus and six other brokerage and fintech cash accounts, for 27 accounts in total.</description>
+    </item>
+    <item>
+      <title>CostCatchr: Bank account cost ledger</title>
+      <link>https://faintsignallabs.com/releases/#costcatchr-21</link>
+      <guid isPermaLink="false">costcatchr-21</guid>
+      <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
+      <category>CostCatchr</category>
+      <description>A new bank account ledger compares 20 US accounts, with a net value calculator for fees and interest.</description>
+    </item>
+    <item>
+      <title>CostCatchr: Redesigned homepage</title>
+      <link>https://faintsignallabs.com/releases/#costcatchr-20</link>
+      <guid isPermaLink="false">costcatchr-20</guid>
+      <pubDate>Sat, 28 Nov 2026 12:00:00 GMT</pubDate>
+      <category>CostCatchr</category>
+      <description>A new homepage that puts the cost ledger and the tools to compare cards side by side.</description>
+    </item>
+    <item>
+      <title>CostCatchr: Rewards and net annual value calculator</title>
+      <link>https://faintsignallabs.com/releases/#costcatchr-17</link>
+      <guid isPermaLink="false">costcatchr-17</guid>
+      <pubDate>Sat, 28 Nov 2026 12:00:00 GMT</pubDate>
+      <category>CostCatchr</category>
+      <description>Card pages now include rewards details and a calculator that shows a card's net annual value for your own spending.</description>
+    </item>
+    <item>
+      <title>CostCatchr: Credit card cost leaderboard</title>
+      <link>https://faintsignallabs.com/releases/#costcatchr-12</link>
+      <guid isPermaLink="false">costcatchr-12</guid>
+      <pubDate>Sat, 28 Nov 2026 12:00:00 GMT</pubDate>
+      <category>CostCatchr</category>
+      <description>A public leaderboard ranks credit cards by what they really cost, with a detail page for every card.</description>
+    </item>
+    <item>
+      <title>CostCatchr: 41 more cards from 9 issuers</title>
+      <link>https://faintsignallabs.com/releases/#costcatchr-10</link>
+      <guid isPermaLink="false">costcatchr-10</guid>
+      <pubDate>Sat, 28 Nov 2026 12:00:00 GMT</pubDate>
+      <category>CostCatchr</category>
+      <description>Added 41 cards from 9 more issuers, sourced from credit card agreements filed with the CFPB.</description>
+    </item>
+    <item>
+      <title>CostCatchr: Top 100 credit card registry</title>
+      <link>https://faintsignallabs.com/releases/#costcatchr-9</link>
+      <guid isPermaLink="false">costcatchr-9</guid>
+      <pubDate>Sat, 28 Nov 2026 12:00:00 GMT</pubDate>
+      <category>CostCatchr</category>
+      <description>CostCatchr launches with a registry of the top 100 US credit cards and monitors their official disclosures for changes.</description>
+    </item>
+  </channel>
+</rss>
