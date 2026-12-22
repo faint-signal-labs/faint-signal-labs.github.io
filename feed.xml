@@ -7,6 +7,14 @@
     <description>What changed in CostCatchr and HoldingsRisk.</description>
     <language>en-us</language>
     <item>
+      <title>HoldingsRisk: SEC filing connection discovery and weighted fund holdings</title>
+      <link>https://faintsignallabs.com/releases/#holdingsrisk-37</link>
+      <guid isPermaLink="false">holdingsrisk-37</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
+      <category>HoldingsRisk</category>
+      <description>SEC filings that mention other tracked vendors, cloud providers, or clients now automatically propose draft connections in your review queue before affecting risk scores. You can also record exact percentage weights on fund and index holdings so larger positions carry proportionally more weight than tiny constituents.</description>
+    </item>
+    <item>
       <title>HoldingsRisk: Faster pages</title>
       <link>https://faintsignallabs.com/releases/#holdingsrisk-28</link>
       <guid isPermaLink="false">holdingsrisk-28</guid>

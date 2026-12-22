@@ -1,4 +1,5 @@
 [
+  {"id":"holdingsrisk-37","product":"holdingsrisk","date":"2026-12-22","title":"SEC filing connection discovery and weighted fund holdings","note":"SEC filings that mention other tracked vendors, cloud providers, or clients now automatically propose draft connections in your review queue before affecting risk scores. You can also record exact percentage weights on fund and index holdings so larger positions carry proportionally more weight than tiny constituents."},
   {"id":"holdingsrisk-28","product":"holdingsrisk","date":"2026-12-20","title":"Faster pages","note":"Pages load faster and the site holds up better under heavy traffic."},
   {"id":"costcatchr-77","product":"costcatchr","date":"2026-12-19","title":"More dependable updates","note":"Reading issuer documents now retries automatically after a failure, so updates are less likely to be delayed."},
   {"id":"holdingsrisk-27","product":"holdingsrisk","date":"2026-12-19","title":"Live SEC updates restored","note":"New SEC filings appear within two hours again, after a gap from Dec 13 to Dec 19. Filings from that period have been added."},
