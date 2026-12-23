@@ -1,4 +1,5 @@
 [
+  {"id":"holdingsrisk-47","product":"holdingsrisk","date":"2026-12-23","title":"Company pages show the same events as your dashboard","note":"Opening a company from your watchlist now lists the filings and incidents behind its risk score, including exposure through funds that hold it."},
   {"id":"holdingsrisk-28","product":"holdingsrisk","date":"2026-12-20","title":"Faster pages","note":"Pages load faster and the site holds up better under heavy traffic."},
   {"id":"costcatchr-77","product":"costcatchr","date":"2026-12-19","title":"More dependable updates","note":"Reading issuer documents now retries automatically after a failure, so updates are less likely to be delayed."},
   {"id":"holdingsrisk-27","product":"holdingsrisk","date":"2026-12-19","title":"Live SEC updates restored","note":"New SEC filings appear within two hours again, after a gap from Dec 13 to Dec 19. Filings from that period have been added."},

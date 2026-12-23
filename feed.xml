@@ -7,6 +7,14 @@
     <description>What changed in CostCatchr and HoldingsRisk.</description>
     <language>en-us</language>
     <item>
+      <title>HoldingsRisk: Company pages show the same events as your dashboard</title>
+      <link>https://faintsignallabs.com/releases/#holdingsrisk-47</link>
+      <guid isPermaLink="false">holdingsrisk-47</guid>
+      <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
+      <category>HoldingsRisk</category>
+      <description>Opening a company from your watchlist now lists the filings and incidents behind its risk score, including exposure through funds that hold it.</description>
+    </item>
+    <item>
       <title>HoldingsRisk: Faster pages</title>
       <link>https://faintsignallabs.com/releases/#holdingsrisk-28</link>
       <guid isPermaLink="false">holdingsrisk-28</guid>
