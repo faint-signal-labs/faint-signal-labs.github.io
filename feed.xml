@@ -7,6 +7,14 @@
     <description>What changed in CostCatchr and HoldingsRisk.</description>
     <language>en-us</language>
     <item>
+      <title>HoldingsRisk: Clearer company pages</title>
+      <link>https://faintsignallabs.com/releases/#holdingsrisk-57</link>
+      <guid isPermaLink="false">holdingsrisk-57</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <category>HoldingsRisk</category>
+      <description>Company pages now open with what happened, where it stands and how you may be exposed, followed by a dated timeline with sources. Technical encryption details are still there, one click away.</description>
+    </item>
+    <item>
       <title>HoldingsRisk: One incident, one entry</title>
       <link>https://faintsignallabs.com/releases/#holdingsrisk-56</link>
       <guid isPermaLink="false">holdingsrisk-56</guid>
