@@ -8,11 +8,15 @@
 import { appendFileSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
-import { addEntries, buildFeed } from "./add-release.mjs";
+import { addEntries, writeOutputs } from "./add-release.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 
-/** Returns { title, note } or null when the PR has no user-facing note. */
+/**
+ * Returns { title, note }, null when the PR has no user-facing note (no
+ * section, or "none"), or { error } when a note was written but not in the
+ * Title:/Note: format, so it fails the job instead of being dropped silently.
+ */
 export function parseReleaseNote(body) {
   const text = (body ?? "").replace(/<!--[\s\S]*?-->/g, "").replace(/\r/g, "");
   const m = /^##\s*Release note\s*$([\s\S]*?)(?=^##\s|(?![\s\S]))/im.exec(text);
@@ -21,7 +25,9 @@ export function parseReleaseNote(body) {
   if (!section || /^none\b/i.test(section)) return null;
   const title = /^[ \t]*Title:[ \t]*(.+)$/im.exec(section)?.[1]?.trim();
   const note = /^[ \t]*Note:[ \t]*([\s\S]+)$/im.exec(section)?.[1]?.replace(/\s+/g, " ").trim();
-  if (!title || !note) return null;
+  if (!title || !note) {
+    return { error: 'Release note must have a "Title:" line and a "Note:" line (or say "none").' };
+  }
   return { title, note };
 }
 
@@ -35,6 +41,10 @@ if (import.meta.url === `file://${process.argv[1]}`) {
   const event = JSON.parse(readFileSync(process.env.GITHUB_EVENT_PATH ?? "", "utf8"));
   const pr = event.pull_request;
   const parsed = pr?.merged ? parseReleaseNote(pr.body) : null;
+  if (parsed?.error) {
+    console.log(`::error title=Release note not published::${parsed.error}`);
+    process.exit(1);
+  }
   if (!parsed) {
     console.log("No user-facing release note on this PR; nothing to publish.");
     output("skip", "true");
@@ -55,8 +65,7 @@ if (import.meta.url === `file://${process.argv[1]}`) {
     console.log(`::error title=Release note rejected::${err.message}`);
     process.exit(1);
   }
-  writeFileSync(dataPath, `[\n${entries.map((e) => `  ${JSON.stringify(e)}`).join(",\n")}\n]\n`);
-  writeFileSync(join(ROOT, "feed.xml"), buildFeed(entries));
+  writeOutputs(entries);
   output("skip", "false");
   output("id", entry.id);
   writeFileSync(join(ROOT, ".release-entry.json"), JSON.stringify(entry));

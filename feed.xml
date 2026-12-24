@@ -7,6 +7,62 @@
     <description>What changed in CostCatchr and HoldingsRisk.</description>
     <language>en-us</language>
     <item>
+      <title>HoldingsRisk: Weekly encryption checks for every company</title>
+      <link>https://faintsignallabs.com/releases/#holdingsrisk-51</link>
+      <guid isPermaLink="false">holdingsrisk-51</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <category>HoldingsRisk</category>
+      <description>Every tracked company's website encryption is now re-checked weekly against the NSA's post-quantum guidance, and the checks now cover the S&amp;P 500.</description>
+    </item>
+    <item>
+      <title>HoldingsRisk: Failing sources pause themselves</title>
+      <link>https://faintsignallabs.com/releases/#holdingsrisk-50</link>
+      <guid isPermaLink="false">holdingsrisk-50</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <category>HoldingsRisk</category>
+      <description>Sources that fail 10 checks in a row are now paused automatically, with the reason shown on the Sources page. Resume them any time.</description>
+    </item>
+    <item>
+      <title>HoldingsRisk: Company pages show the same events as your dashboard</title>
+      <link>https://faintsignallabs.com/releases/#holdingsrisk-47</link>
+      <guid isPermaLink="false">holdingsrisk-47</guid>
+      <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
+      <category>HoldingsRisk</category>
+      <description>Opening a company from your watchlist now lists the filings and incidents behind its risk score, including exposure through funds that hold it.</description>
+    </item>
+    <item>
+      <title>HoldingsRisk: Your watchlist now shows real events</title>
+      <link>https://faintsignallabs.com/releases/#holdingsrisk-45</link>
+      <guid isPermaLink="false">holdingsrisk-45</guid>
+      <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
+      <category>HoldingsRisk</category>
+      <description>Companies on your watchlist now pick up the filings and incidents we track for them, including exposure through funds that hold them.</description>
+    </item>
+    <item>
+      <title>HoldingsRisk: Starter watchlist uses real companies</title>
+      <link>https://faintsignallabs.com/releases/#holdingsrisk-44</link>
+      <guid isPermaLink="false">holdingsrisk-44</guid>
+      <pubDate>Wed, 23 Dec 2026 12:00:00 GMT</pubDate>
+      <category>HoldingsRisk</category>
+      <description>New accounts now start with a watchlist of real companies and funds instead of example data, so every risk you see comes from real filings and advisories.</description>
+    </item>
+    <item>
+      <title>HoldingsRisk: SEC filing connection discovery and weighted fund holdings</title>
+      <link>https://faintsignallabs.com/releases/#holdingsrisk-37</link>
+      <guid isPermaLink="false">holdingsrisk-37</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
+      <category>HoldingsRisk</category>
+      <description>SEC filings that mention other tracked vendors, cloud providers, or clients now automatically propose draft connections in your review queue before affecting risk scores. You can also record exact percentage weights on fund and index holdings so larger positions carry proportionally more weight than tiny constituents.</description>
+    </item>
+    <item>
+      <title>HoldingsRisk: Smarter secondary-impact rules and connection review queue</title>
+      <link>https://faintsignallabs.com/releases/#holdingsrisk-35</link>
+      <guid isPermaLink="false">holdingsrisk-35</guid>
+      <pubDate>Mon, 21 Dec 2026 12:00:00 GMT</pubDate>
+      <category>HoldingsRisk</category>
+      <description>Secondary risk scores now reflect how each type of incident affects each kind of relationship, so a vendor's routine executive change no longer flags every customer, while subsidiary outages roll up to parent companies. New connections found in news and notes wait in a review queue for your approval.</description>
+    </item>
+    <item>
       <title>HoldingsRisk: Faster pages</title>
       <link>https://faintsignallabs.com/releases/#holdingsrisk-28</link>
       <guid isPermaLink="false">holdingsrisk-28</guid>

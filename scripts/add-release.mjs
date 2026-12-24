@@ -14,6 +14,7 @@ import { fileURLToPath } from "node:url";
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const DATA = join(ROOT, "releases", "releases.json");
 const FEED = join(ROOT, "feed.xml");
+const SITEMAP = join(ROOT, "sitemap.xml");
 const SITE = "https://faintsignallabs.com";
 
 export const PRODUCTS = {
@@ -22,7 +23,9 @@ export const PRODUCTS = {
 };
 
 // Public notes describe what changed for users, never how it works inside.
-const INTERNAL = /\b(gemini|openai|claude|gpt|llm|prompt|rubric|threshold|confidence score|stack trace|illegal invocation)\b/i;
+// Notes are merged and published without a human review, so this is the review.
+const INTERNAL =
+  /\b(gemini|openai|claude|gpt|llm|prompt|rubric|threshold|confidence score|stack trace|illegal invocation|d1|sql|migration|cron|api key|secret)\b/i;
 
 export function validate(e) {
   const errs = [];
@@ -70,6 +73,39 @@ ${items}
 `;
 }
 
+/**
+ * Sitemap for the static site. The home page keeps the lastmod already in
+ * sitemap.xml (edit it there when the page changes); /releases/ takes the date
+ * of the newest release so crawlers revisit it after each note.
+ */
+export function buildSitemap(entries, currentSitemap = "") {
+  const home = /<loc>https:\/\/faintsignallabs\.com\/<\/loc>\s*<lastmod>([\d-]+)<\/lastmod>/.exec(currentSitemap)?.[1] ?? "2026-12-19";
+  const releases = entries[0]?.date ?? home;
+  const url = (loc, lastmod, changefreq, priority) => `  <url>
+    <loc>${SITE}${loc}</loc>
+    <lastmod>${lastmod}</lastmod>
+    <changefreq>${changefreq}</changefreq>
+    <priority>${priority}</priority>
+  </url>`;
+  return `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${url("/", home, "monthly", "1.0")}
+${url("/releases/", releases, "weekly", "0.8")}
+</urlset>
+`;
+}
+
+/** Writes releases.json, feed.xml and sitemap.xml for the given entries. */
+export function writeOutputs(entries) {
+  writeFileSync(DATA, `[\n${entries.map((e) => `  ${JSON.stringify(e)}`).join(",\n")}\n]\n`);
+  writeFileSync(FEED, buildFeed(entries));
+  let current = "";
+  try {
+    current = readFileSync(SITEMAP, "utf8");
+  } catch {}
+  writeFileSync(SITEMAP, buildSitemap(entries, current));
+}
+
 const sortEntries = (a, b) =>
   b.date.localeCompare(a.date) || Number(b.id.split("-")[1]) - Number(a.id.split("-")[1]);
 
@@ -101,7 +137,6 @@ if (import.meta.url === `file://${process.argv[1]}`) {
   if (a.file) incoming = JSON.parse(readFileSync(a.file, "utf8"));
   else if (!a.rebuild) incoming = [{ id: a.id, product: a.product, date: a.date, title: a.title, note: a.note }];
   const entries = addEntries(existing, incoming);
-  writeFileSync(DATA, `[\n${entries.map((e) => `  ${JSON.stringify(e)}`).join(",\n")}\n]\n`);
-  writeFileSync(FEED, buildFeed(entries));
+  writeOutputs(entries);
   console.log(`releases: ${entries.length} entries (${incoming.length} added or updated)`);
 }
