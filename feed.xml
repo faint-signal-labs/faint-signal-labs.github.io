@@ -7,6 +7,14 @@
     <description>What changed in CostCatchr and HoldingsRisk.</description>
     <language>en-us</language>
     <item>
+      <title>HoldingsRisk: One incident, one entry</title>
+      <link>https://faintsignallabs.com/releases/#holdingsrisk-56</link>
+      <guid isPermaLink="false">holdingsrisk-56</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <category>HoldingsRisk</category>
+      <description>Follow-up filings and news about the same cyber incident now appear on a single timeline instead of as separate risks. Routine board and executive changes no longer raise a company's risk score.</description>
+    </item>
+    <item>
       <title>HoldingsRisk: Clearer handling of exploited-vulnerability alerts</title>
       <link>https://faintsignallabs.com/releases/#holdingsrisk-55</link>
       <guid isPermaLink="false">holdingsrisk-55</guid>
