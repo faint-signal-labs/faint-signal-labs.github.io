@@ -7,6 +7,14 @@
     <description>What changed in CostCatchr and HoldingsRisk.</description>
     <language>en-us</language>
     <item>
+      <title>HoldingsRisk: Compare sectors</title>
+      <link>https://faintsignallabs.com/releases/#holdingsrisk-63</link>
+      <guid isPermaLink="false">holdingsrisk-63</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <category>HoldingsRisk</category>
+      <description>The new Sector Health page compares market sectors by cyber incidents, leadership changes, financial trouble, legal filings and website security.</description>
+    </item>
+    <item>
       <title>HoldingsRisk: Website security in plain words</title>
       <link>https://faintsignallabs.com/releases/#holdingsrisk-62</link>
       <guid isPermaLink="false">holdingsrisk-62</guid>
