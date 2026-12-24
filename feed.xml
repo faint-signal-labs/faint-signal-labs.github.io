@@ -7,6 +7,14 @@
     <description>What changed in CostCatchr and HoldingsRisk.</description>
     <language>en-us</language>
     <item>
+      <title>HoldingsRisk: Cleaner event timelines</title>
+      <link>https://faintsignallabs.com/releases/#holdingsrisk-54</link>
+      <guid isPermaLink="false">holdingsrisk-54</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <category>HoldingsRisk</category>
+      <description>Event timelines now show a working link arrow on source references, and new events open with a plain &quot;First reported&quot; entry.</description>
+    </item>
+    <item>
       <title>HoldingsRisk: Weekly encryption checks for every company</title>
       <link>https://faintsignallabs.com/releases/#holdingsrisk-51</link>
       <guid isPermaLink="false">holdingsrisk-51</guid>

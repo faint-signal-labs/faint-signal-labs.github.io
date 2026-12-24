@@ -1,4 +1,5 @@
 [
+  {"id":"holdingsrisk-54","product":"holdingsrisk","date":"2026-12-24","title":"Cleaner event timelines","note":"Event timelines now show a working link arrow on source references, and new events open with a plain \"First reported\" entry."},
   {"id":"holdingsrisk-51","product":"holdingsrisk","date":"2026-12-24","title":"Weekly encryption checks for every company","note":"Every tracked company's website encryption is now re-checked weekly against the NSA's post-quantum guidance, and the checks now cover the S&P 500."},
   {"id":"holdingsrisk-50","product":"holdingsrisk","date":"2026-12-24","title":"Failing sources pause themselves","note":"Sources that fail 10 checks in a row are now paused automatically, with the reason shown on the Sources page. Resume them any time."},
   {"id":"holdingsrisk-47","product":"holdingsrisk","date":"2026-12-23","title":"Company pages show the same events as your dashboard","note":"Opening a company from your watchlist now lists the filings and incidents behind its risk score, including exposure through funds that hold it."},
