@@ -7,6 +7,14 @@
     <description>What changed in CostCatchr and HoldingsRisk.</description>
     <language>en-us</language>
     <item>
+      <title>HoldingsRisk: Clearer handling of exploited-vulnerability alerts</title>
+      <link>https://faintsignallabs.com/releases/#holdingsrisk-55</link>
+      <guid isPermaLink="false">holdingsrisk-55</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <category>HoldingsRisk</category>
+      <description>When CISA warns that a product flaw is being exploited, each affected company now gets its own watch item instead of being marked as breached, since fixes are usually available and the risk is to customers who haven't updated.</description>
+    </item>
+    <item>
       <title>HoldingsRisk: Cleaner event timelines</title>
       <link>https://faintsignallabs.com/releases/#holdingsrisk-54</link>
       <guid isPermaLink="false">holdingsrisk-54</guid>
