@@ -7,6 +7,14 @@
     <description>What changed in CostCatchr and HoldingsRisk.</description>
     <language>en-us</language>
     <item>
+      <title>HoldingsRisk: Plain risk status across the site</title>
+      <link>https://faintsignallabs.com/releases/#holdingsrisk-60</link>
+      <guid isPermaLink="false">holdingsrisk-60</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <category>HoldingsRisk</category>
+      <description>The overview and company list now show a plain status, open issues and website security for each company, in place of numbers.</description>
+    </item>
+    <item>
       <title>HoldingsRisk: Website security at a glance</title>
       <link>https://faintsignallabs.com/releases/#holdingsrisk-59</link>
       <guid isPermaLink="false">holdingsrisk-59</guid>
