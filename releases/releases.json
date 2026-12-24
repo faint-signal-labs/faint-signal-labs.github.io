@@ -1,4 +1,5 @@
 [
+  {"id":"holdingsrisk-61","product":"holdingsrisk","date":"2026-12-24","title":"A clearer overview","note":"The overview now focuses on incidents and filings. Website security is shown for each company in its own column instead of the timeline."},
   {"id":"holdingsrisk-60","product":"holdingsrisk","date":"2026-12-24","title":"Plain risk status across the site","note":"The overview and company list now show a plain status, open issues and website security for each company, in place of numbers."},
   {"id":"holdingsrisk-59","product":"holdingsrisk","date":"2026-12-24","title":"Website security at a glance","note":"Company pages now show website security as a simple checklist: where the site is today, the target, and how it compares with other companies."},
   {"id":"holdingsrisk-57","product":"holdingsrisk","date":"2026-12-24","title":"Clearer company pages","note":"Company pages now open with what happened, where it stands and how you may be exposed, followed by a dated timeline with sources. Technical encryption details are still there, one click away."},
