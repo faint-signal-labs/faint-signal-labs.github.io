@@ -7,6 +7,14 @@
     <description>What changed in CostCatchr and HoldingsRisk.</description>
     <language>en-us</language>
     <item>
+      <title>HoldingsRisk: More breached companies in Sector Health</title>
+      <link>https://faintsignallabs.com/releases/#holdingsrisk-67</link>
+      <guid isPermaLink="false">holdingsrisk-67</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 GMT</pubDate>
+      <category>HoldingsRisk</category>
+      <description>Sector Health now also counts companies outside our main group that reported a breach to the SEC. They appear beside each sector's share and don't change the percentages.</description>
+    </item>
+    <item>
       <title>HoldingsRisk: Compare sectors</title>
       <link>https://faintsignallabs.com/releases/#holdingsrisk-63</link>
       <guid isPermaLink="false">holdingsrisk-63</guid>
