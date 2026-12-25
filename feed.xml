@@ -7,6 +7,14 @@
     <description>What changed in CostCatchr and HoldingsRisk.</description>
     <language>en-us</language>
     <item>
+      <title>HoldingsRisk: Clearer label for write-downs</title>
+      <link>https://faintsignallabs.com/releases/#holdingsrisk-71</link>
+      <guid isPermaLink="false">holdingsrisk-71</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 GMT</pubDate>
+      <category>HoldingsRisk</category>
+      <description>When a company lowers the value of its assets, we now call it a write-down instead of financial distress.</description>
+    </item>
+    <item>
       <title>HoldingsRisk: Alerts from quarterly and annual reports</title>
       <link>https://faintsignallabs.com/releases/#holdingsrisk-69</link>
       <guid isPermaLink="false">holdingsrisk-69</guid>
@@ -397,14 +405,6 @@
       <pubDate>Sat, 28 Nov 2026 12:00:00 GMT</pubDate>
       <category>CostCatchr</category>
       <description>Added 41 cards from 9 more issuers, sourced from credit card agreements filed with the CFPB.</description>
-    </item>
-    <item>
-      <title>CostCatchr: Top 100 credit card registry</title>
-      <link>https://faintsignallabs.com/releases/#costcatchr-9</link>
-      <guid isPermaLink="false">costcatchr-9</guid>
-      <pubDate>Sat, 28 Nov 2026 12:00:00 GMT</pubDate>
-      <category>CostCatchr</category>
-      <description>CostCatchr launches with a registry of the top 100 US credit cards and monitors their official disclosures for changes.</description>
     </item>
   </channel>
 </rss>
