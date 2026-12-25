@@ -1,4 +1,5 @@
 [
+  {"id":"holdingsrisk-69","product":"holdingsrisk","date":"2026-12-25","title":"Alerts from quarterly and annual reports","note":"Company pages now show when a company reports that its financial controls were not effective, or takes a large write-down, in its quarterly and annual reports."},
   {"id":"holdingsrisk-67","product":"holdingsrisk","date":"2026-12-25","title":"More breached companies in Sector Health","note":"Sector Health now also counts companies outside our main group that reported a breach to the SEC. They appear beside each sector's share and don't change the percentages."},
   {"id":"holdingsrisk-63","product":"holdingsrisk","date":"2026-12-24","title":"Compare sectors","note":"The new Sector Health page compares market sectors by cyber incidents, leadership changes, financial trouble, legal filings and website security."},
   {"id":"holdingsrisk-62","product":"holdingsrisk","date":"2026-12-24","title":"Website security in plain words","note":"Website security entries and page descriptions now say what was found and what the target is, without technical codes."},
