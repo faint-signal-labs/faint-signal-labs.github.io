@@ -7,6 +7,14 @@
     <description>What changed in CostCatchr and HoldingsRisk.</description>
     <language>en-us</language>
     <item>
+      <title>HoldingsRisk: Alerts from quarterly and annual reports</title>
+      <link>https://faintsignallabs.com/releases/#holdingsrisk-69</link>
+      <guid isPermaLink="false">holdingsrisk-69</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 GMT</pubDate>
+      <category>HoldingsRisk</category>
+      <description>Company pages now show when a company reports that its financial controls were not effective, or takes a large write-down, in its quarterly and annual reports.</description>
+    </item>
+    <item>
       <title>HoldingsRisk: More breached companies in Sector Health</title>
       <link>https://faintsignallabs.com/releases/#holdingsrisk-67</link>
       <guid isPermaLink="false">holdingsrisk-67</guid>
