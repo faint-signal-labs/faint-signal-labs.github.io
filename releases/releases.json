@@ -1,4 +1,5 @@
 [
+  {"id":"holdingsrisk-67","product":"holdingsrisk","date":"2026-12-25","title":"More breached companies in Sector Health","note":"Sector Health now also counts companies outside our main group that reported a breach to the SEC. They appear beside each sector's share and don't change the percentages."},
   {"id":"holdingsrisk-63","product":"holdingsrisk","date":"2026-12-24","title":"Compare sectors","note":"The new Sector Health page compares market sectors by cyber incidents, leadership changes, financial trouble, legal filings and website security."},
   {"id":"holdingsrisk-62","product":"holdingsrisk","date":"2026-12-24","title":"Website security in plain words","note":"Website security entries and page descriptions now say what was found and what the target is, without technical codes."},
   {"id":"holdingsrisk-61","product":"holdingsrisk","date":"2026-12-24","title":"A clearer overview","note":"The overview now focuses on incidents and filings. Website security is shown for each company in its own column instead of the timeline."},
