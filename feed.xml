@@ -7,6 +7,14 @@
     <description>What changed in CostCatchr and HoldingsRisk.</description>
     <language>en-us</language>
     <item>
+      <title>HoldingsRisk: Ask an AI assistant about your companies' risks</title>
+      <link>https://faintsignallabs.com/releases/#holdingsrisk-76</link>
+      <guid isPermaLink="false">holdingsrisk-76</guid>
+      <pubDate>Sat, 26 Dec 2026 12:00:00 GMT</pubDate>
+      <category>HoldingsRisk</category>
+      <description>Pro accounts can now connect an AI assistant and ask things like &quot;Has anything affected my holdings this month?&quot; Answers come from the same records as the site, with links to sources. It can read your account, including holdings and notes, but can't change it. One assistant works so far: see the last item in the HoldingsRisk menu to connect or disconnect.</description>
+    </item>
+    <item>
       <title>HoldingsRisk: Clearer label for write-downs</title>
       <link>https://faintsignallabs.com/releases/#holdingsrisk-71</link>
       <guid isPermaLink="false">holdingsrisk-71</guid>
@@ -397,14 +405,6 @@
       <pubDate>Sat, 28 Nov 2026 12:00:00 GMT</pubDate>
       <category>CostCatchr</category>
       <description>A public leaderboard ranks credit cards by what they really cost, with a detail page for every card.</description>
-    </item>
-    <item>
-      <title>CostCatchr: 41 more cards from 9 issuers</title>
-      <link>https://faintsignallabs.com/releases/#costcatchr-10</link>
-      <guid isPermaLink="false">costcatchr-10</guid>
-      <pubDate>Sat, 28 Nov 2026 12:00:00 GMT</pubDate>
-      <category>CostCatchr</category>
-      <description>Added 41 cards from 9 more issuers, sourced from credit card agreements filed with the CFPB.</description>
     </item>
   </channel>
 </rss>
