@@ -7,6 +7,14 @@
     <description>What changed in CostCatchr and HoldingsRisk.</description>
     <language>en-us</language>
     <item>
+      <title>HoldingsRisk: Your own companies now show their full status</title>
+      <link>https://faintsignallabs.com/releases/#holdingsrisk-77</link>
+      <guid isPermaLink="false">holdingsrisk-77</guid>
+      <pubDate>Sat, 26 Dec 2026 12:00:00 GMT</pubDate>
+      <category>HoldingsRisk</category>
+      <description>On the Entities page, companies you added now show the same open issues as the rest of HoldingsRisk. Their website security result appears too, when we have one.</description>
+    </item>
+    <item>
       <title>HoldingsRisk: Ask an AI assistant about your companies' risks</title>
       <link>https://faintsignallabs.com/releases/#holdingsrisk-76</link>
       <guid isPermaLink="false">holdingsrisk-76</guid>
@@ -397,14 +405,6 @@
       <pubDate>Sat, 28 Nov 2026 12:00:00 GMT</pubDate>
       <category>CostCatchr</category>
       <description>Card pages now include rewards details and a calculator that shows a card's net annual value for your own spending.</description>
-    </item>
-    <item>
-      <title>CostCatchr: Credit card cost leaderboard</title>
-      <link>https://faintsignallabs.com/releases/#costcatchr-12</link>
-      <guid isPermaLink="false">costcatchr-12</guid>
-      <pubDate>Sat, 28 Nov 2026 12:00:00 GMT</pubDate>
-      <category>CostCatchr</category>
-      <description>A public leaderboard ranks credit cards by what they really cost, with a detail page for every card.</description>
     </item>
   </channel>
 </rss>
