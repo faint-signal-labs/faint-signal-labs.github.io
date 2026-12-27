@@ -7,6 +7,14 @@
     <description>What changed in CostCatchr and HoldingsRisk.</description>
     <language>en-us</language>
     <item>
+      <title>HoldingsRisk: Updates now show when things really happened</title>
+      <link>https://faintsignallabs.com/releases/#holdingsrisk-78</link>
+      <guid isPermaLink="false">holdingsrisk-78</guid>
+      <pubDate>Sun, 27 Dec 2026 12:00:00 GMT</pubDate>
+      <category>HoldingsRisk</category>
+      <description>Updates to a risk event can now carry the date something happened, so timelines and durations are more accurate. Pro members who connect an assistant also see the latest development with each recent event.</description>
+    </item>
+    <item>
       <title>HoldingsRisk: Your own companies now show their full status</title>
       <link>https://faintsignallabs.com/releases/#holdingsrisk-77</link>
       <guid isPermaLink="false">holdingsrisk-77</guid>
@@ -397,14 +405,6 @@
       <pubDate>Sat, 28 Nov 2026 12:00:00 GMT</pubDate>
       <category>CostCatchr</category>
       <description>A new homepage that puts the cost ledger and the tools to compare cards side by side.</description>
-    </item>
-    <item>
-      <title>CostCatchr: Rewards and net annual value calculator</title>
-      <link>https://faintsignallabs.com/releases/#costcatchr-17</link>
-      <guid isPermaLink="false">costcatchr-17</guid>
-      <pubDate>Sat, 28 Nov 2026 12:00:00 GMT</pubDate>
-      <category>CostCatchr</category>
-      <description>Card pages now include rewards details and a calculator that shows a card's net annual value for your own spending.</description>
     </item>
   </channel>
 </rss>
