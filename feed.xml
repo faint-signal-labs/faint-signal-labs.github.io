@@ -7,6 +7,14 @@
     <description>What changed in CostCatchr and HoldingsRisk.</description>
     <language>en-us</language>
     <item>
+      <title>HoldingsRisk: DNS and API security checks on company pages</title>
+      <link>https://faintsignallabs.com/releases/#holdingsrisk-86</link>
+      <guid isPermaLink="false">holdingsrisk-86</guid>
+      <pubDate>Sun, 27 Dec 2026 12:00:00 GMT</pubDate>
+      <category>HoldingsRisk</category>
+      <description>Company pages now include checks across a company's public DNS, login, and API addresses—including email spoofing protection, certificate locks, encryption on API and sign-in endpoints, and leftover cloud aliases.</description>
+    </item>
+    <item>
       <title>HoldingsRisk: Nasdaq-100 added</title>
       <link>https://faintsignallabs.com/releases/#holdingsrisk-79</link>
       <guid isPermaLink="false">holdingsrisk-79</guid>
@@ -397,14 +405,6 @@
       <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
       <category>CostCatchr</category>
       <description>Added Vanguard Cash Plus and six other brokerage and fintech cash accounts, for 27 accounts in total.</description>
-    </item>
-    <item>
-      <title>CostCatchr: Bank account cost ledger</title>
-      <link>https://faintsignallabs.com/releases/#costcatchr-21</link>
-      <guid isPermaLink="false">costcatchr-21</guid>
-      <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
-      <category>CostCatchr</category>
-      <description>A new bank account ledger compares 20 US accounts, with a net value calculator for fees and interest.</description>
     </item>
   </channel>
 </rss>
