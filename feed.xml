@@ -7,6 +7,14 @@
     <description>What changed in CostCatchr and HoldingsRisk.</description>
     <language>en-us</language>
     <item>
+      <title>HoldingsRisk: Nasdaq-100 added</title>
+      <link>https://faintsignallabs.com/releases/#holdingsrisk-79</link>
+      <guid isPermaLink="false">holdingsrisk-79</guid>
+      <pubDate>Sun, 27 Dec 2026 12:00:00 GMT</pubDate>
+      <category>HoldingsRisk</category>
+      <description>If you hold the Nasdaq-100, you can now see risks at 85 of its 100 companies. The other 15 are listed on its page.</description>
+    </item>
+    <item>
       <title>HoldingsRisk: Updates now show when things really happened</title>
       <link>https://faintsignallabs.com/releases/#holdingsrisk-78</link>
       <guid isPermaLink="false">holdingsrisk-78</guid>
@@ -397,14 +405,6 @@
       <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
       <category>CostCatchr</category>
       <description>A new bank account ledger compares 20 US accounts, with a net value calculator for fees and interest.</description>
-    </item>
-    <item>
-      <title>CostCatchr: Redesigned homepage</title>
-      <link>https://faintsignallabs.com/releases/#costcatchr-20</link>
-      <guid isPermaLink="false">costcatchr-20</guid>
-      <pubDate>Sat, 28 Nov 2026 12:00:00 GMT</pubDate>
-      <category>CostCatchr</category>
-      <description>A new homepage that puts the cost ledger and the tools to compare cards side by side.</description>
     </item>
   </channel>
 </rss>
