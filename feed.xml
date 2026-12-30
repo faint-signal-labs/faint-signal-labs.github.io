@@ -7,6 +7,14 @@
     <description>What changed in CostCatchr and HoldingsRisk.</description>
     <language>en-us</language>
     <item>
+      <title>HoldingsRisk: Search from the home page</title>
+      <link>https://faintsignallabs.com/releases/#holdingsrisk-112</link>
+      <guid isPermaLink="false">holdingsrisk-112</guid>
+      <pubDate>Wed, 30 Dec 2026 12:00:00 GMT</pubDate>
+      <category>HoldingsRisk</category>
+      <description>The home page now opens with a search box. Look up a company, ticker, sector or topic and see what has happened, newest first. Below it, a 12-week chart and three simple lists show the most serious recent events, so routine filings no longer crowd them out.</description>
+    </item>
+    <item>
       <title>HoldingsRisk: DNS and API security gaps by market sector</title>
       <link>https://faintsignallabs.com/releases/#holdingsrisk-87</link>
       <guid isPermaLink="false">holdingsrisk-87</guid>
@@ -397,14 +405,6 @@
       <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
       <category>CostCatchr</category>
       <description>AI assistants can now look up CostCatchr card and bank data through MCP at mcp.costcatchr.com, with a free tier. Privacy and terms pages were added.</description>
-    </item>
-    <item>
-      <title>CostCatchr: Disclosures checked every two hours</title>
-      <link>https://faintsignallabs.com/releases/#costcatchr-24</link>
-      <guid isPermaLink="false">costcatchr-24</guid>
-      <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
-      <category>CostCatchr</category>
-      <description>Issuer disclosure documents are checked for changes every two hours, with results on a public status page.</description>
     </item>
   </channel>
 </rss>
