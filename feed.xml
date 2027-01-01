@@ -7,6 +7,14 @@
     <description>What changed in CostCatchr and HoldingsRisk.</description>
     <language>en-us</language>
     <item>
+      <title>HoldingsRisk: Examples no longer stick to your search</title>
+      <link>https://faintsignallabs.com/releases/#holdingsrisk-123</link>
+      <guid isPermaLink="false">holdingsrisk-123</guid>
+      <pubDate>Fri, 01 Jan 2027 12:00:00 GMT</pubDate>
+      <category>HoldingsRisk</category>
+      <description>After you press an example on the home page, clicking into the search box selects its text, so what you type replaces it.</description>
+    </item>
+    <item>
       <title>HoldingsRisk: Search from the home page</title>
       <link>https://faintsignallabs.com/releases/#holdingsrisk-112</link>
       <guid isPermaLink="false">holdingsrisk-112</guid>
@@ -397,14 +405,6 @@
       <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
       <category>CostCatchr</category>
       <description>Added January to September 2026 rate history for tracked cards and accounts, from archived issuer pages.</description>
-    </item>
-    <item>
-      <title>CostCatchr: CostCatchr for AI assistants</title>
-      <link>https://faintsignallabs.com/releases/#costcatchr-31</link>
-      <guid isPermaLink="false">costcatchr-31</guid>
-      <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
-      <category>CostCatchr</category>
-      <description>AI assistants can now look up CostCatchr card and bank data through MCP at mcp.costcatchr.com, with a free tier. Privacy and terms pages were added.</description>
     </item>
   </channel>
 </rss>
